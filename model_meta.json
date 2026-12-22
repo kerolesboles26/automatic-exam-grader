@@ -1,0 +1,86 @@
+{
+  "sklearn_version": "1.10.0",
+  "selection_criterion": "0.5 * Accuracy (MNIST 10k) + 0.5 * Augmented_Accuracy (Augmented MNIST 10k)",
+  "selected_digit_model": "SVM",
+  "selected_digit_metrics": {
+    "Model": "SVM",
+    "Type": "Supervised",
+    "Eligible_For_Selection": true,
+    "Accuracy": 97.95,
+    "Precision": 97.95,
+    "Recall": 97.94,
+    "F1_Score": 97.94,
+    "Augmented_Accuracy": 97.41,
+    "Selection_Score": 97.68,
+    "Silhouette_Score": null,
+    "ARI": null,
+    "NMI": null,
+    "Train_Time_s": 181.18,
+    "Predict_ms_per_sample": 5.5621,
+    "Implementation": "Calibrated RBF SVC(C=5.0, cv=2) on StandardScaler + PCA(120) HOG"
+  },
+  "benchmark_protocol": {
+    "train_samples": 24000,
+    "test_samples": 10000,
+    "augmented_test_samples": 10000,
+    "hog_params": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        4,
+        4
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys"
+    }
+  },
+  "char_model": {
+    "classes": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "train_samples": 97400,
+    "letter_source": "EMNIST Letters (52000 train / 20800 test) + Multi-font (10400 train from 13 fonts / 3120 test from 4 unseen fonts)",
+    "mnist_digit_accuracy": 97.26,
+    "letter_test_accuracy": 87.71,
+    "cat_letter_accuracy": 92.96,
+    "combined_36_class_accuracy": 90.81,
+    "train_time_s": 610.9
+  }
+}
